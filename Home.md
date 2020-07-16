@@ -1,1 +1,23 @@
-Welcome to the Bibli wiki!
+## Table des matières
+
+- A. Analyse et conception
+   - A.1 Description du sujet
+   - A.2 Cahier des charges
+   - A.3 Diagramme de classe UML
+   - A.4 Concepts OO
+   - A.5 Architecture MVC
+   - A.6 Collection
+   - A.7 Interface graphique
+- B. Implémentation et robustesse
+   - B.1 Gestion des erreurs
+   - B.2 Tests unitaires
+   - B.3 Git
+   - B.4 Propreté du code
+- C. Documentation
+   - C.1 Javadoc
+   - C.2 Manuel d’installation
+- D. Bilan
+   - D.1 Conclusion sur le résultat obtenu
+   - D.2 Conclusion sur vos apprentissages
+   - D.3 Points forts et pistes d’amélioration
+   - D.4 Bonus
