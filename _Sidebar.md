@@ -5,15 +5,12 @@
   * [A.5 Architecture MVC](https://github.com/Const-Babar-Tortue/documents/wiki/Python)
   * [A.6 Collection](https://github.com/Const-Babar-Tortue/documents/wiki/Docker)
   * [A.7 Interface graphique](https://github.com/Const-Babar-Tortue/documents/wiki/Fonctionnnement)
-
   * [B.1 Gestion des erreurs](https://github.com/Const-Babar-Tortue/documents/wiki/classes)
   * [B.2 Tests unitaires](https://github.com/Const-Babar-Tortue/documents/wiki/SQLite)
   * [B.3 Git](https://github.com/Const-Babar-Tortue/documents/wiki/db-schema)
   * [B.4 Propreté du code](https://github.com/Const-Babar-Tortue/documents/wiki/API)
-
   * [C.1 Javadoc](https://github.com/Const-Babar-Tortue/documents/wiki/manuel)
   * [C.2 Manuel d’installation](https://github.com/Const-Babar-Tortue/documents/wiki/Liens)
-
   * [D.1 Conclusion sur le résultat obtenu](https://github.com/Const-Babar-Tortue/documents/wiki/Rapports-interm%C3%A9diaires)
   * [D.2 Conclusion sur vos apprentissage](https://github.com/Const-Babar-Tortue/documents/wiki/Testing)
   * [D.3 Points forts et pistes d’amélioration](https://github.com/Const-Babar-Tortue/documents/wiki/6--Sécurité)
