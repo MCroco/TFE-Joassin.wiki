@@ -1,8 +1,8 @@
 ## Table des matières
 
 - A. Analyse et conception
-   - A.1 Description du sujet
-   - A.2 Cahier des charges
+   - [A.1 Description du sujet](https://github.com/MCroco/Bibli/wiki/descriptif)
+   - [A.2 Cahier des charges](https://github.com/MCroco/Bibli/wiki/cahier-de-charges)
    - A.3 Diagramme de classe UML
    - A.4 Concepts OO
    - A.5 Architecture MVC
