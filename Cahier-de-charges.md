@@ -1,4 +1,4 @@
-## Table des matières
+## Table des matières du PROJET
 
 - A. Analyse et conception
    - [A.0 Backlog](https://github.com/MCroco/Bibli/wiki/backlog)
@@ -28,41 +28,38 @@
 
 ### a. Contexte
 
-Dans le cadre de notre cours de développement web nous avons dû développer une application
-web qui redondera à la demande de notre client TM Net. Cette petite entreprise de maintenance
-a besoin d’une solution afin de gérer sa comptabilité d’une manière rapide et efficace. Nous
-allons nous baser sur le fichier Excel utilisé par l’entreprise pour le moment afin de nous assurer
-que tous les calculs et toute la législation soit respectée.
+Dans le cadre de mon cours de développement application nous avons dû développer une application 
+qui a une certaine utilité et qui réponds aux critères vus en cours. Suite à plusieurs idées trop 
+simplex, ou bien déjà utilisée, j'ai pense à faire l'application FermeLand.
+
+En tenant compte le cadre spécial du projet(examen de seconde session), le seul 'client' sera mon voisin,
+éleveur de 10 poules et un mouton.
+
 
 ### b. Objectifs
 
-Le but du projet est de créer une application qui sera capable, grâce aux informations reçues
-de la base de données principale de l’entreprise, de créer un pattern afin d’anticiper les pannes
-des clients. Ce système sera utilisé pour éviter les encombrements durant l’hiver, car la plupart
-des retards s’annoncent lorsque l’agenda est le plus chargé. Pendant cette période-là les
-commandes inattendues sont inacceptables et une organisation presque militaire est nécessaire
-pour pouvoir répondre aux demandes de tous les clients. Afin de diminuer les conséquences
-financières ainsi que les soucis organisationnels, l’application montre bien sa nécessité dans le
-cadre de l’entreprise.
-Du point de vue technique, l’application sera constituée de 3 parties : DB, Web et virtualisation.
-La base de données choisie est SQLite car il est cross platform, facile à utiliser grâce aux
-nombreux forums et à sa popularité, mais aussi open source.
-Python sera utilisé pour le côté web et la gestion de données sortante de la base de données. En
-étant extrêmement polyvalent, facile à utiliser et à comprendre, il est le choix idéal pour notre
-projet.
-La virtualisation de nos servies sera faite avec Docker afin de nous assurer que si un service
-tombera, les autres ne seront pas affectés. De plus la mise en place des services est beaucoup
-plus rapide
+
+FermeLand est une aide pour les fermiers et pour les personnes qui veulent avoir leur petit élevage 
+à la maison. Nous savons tous que le travail de fermier est très compliqué et bien épuisant, c'est 
+pour cela que cette application à comme but de leur faciliter la vie lors des inspections vétérinaires
+periodiques.
+
+Nous voulons aussi soutenir toute personne qui veut s'investir dans le milieu de l'élevage amateur 
+c'est pour cela que nous notre solution restera gratuite.
+
 
 ### c. Description de l’existant
 
-En ce moment l’entreprise fonctionne avec un fichier Excel qui regroupe tout l’historique
-comptables, mais aussi les formules relatives aux divers calculs. Lors de la création de ce
-fichier, l’aide d’un comptable autorisé a été fourni afin d’assurer la véridicité des calculs. Le
-problème de cette solution est qu’elle n’est pas extrêmement facile d’utilisation, elle n’est pas
-en ligne et les fonctionnalités sont limitées. Le nouveau projet utilisera aussi les calculs, et
-l’idée de ce fichier Excel en l’améliorant du point de vue visuel et du point de vue de son
-utilisation.
+En ce moment il existe des solutions qui permettent la gestion de toute une ferme. 
+Malheureusement ces options impliquent beaucoup d'options qui peuvent s'avérer 
+inutiles, une difficulté en plus pour les personnes moins aptes à utiliser un PC, 
+mais aussi elles excluent les petits fermiers et les éleveurs amateurs, par leur 
+prix d'au moins 180€.
+
+Exemple d'entreprise qui offrent des solutions de gestion : 
+* [iFarma](https://ifarma.agrostis.gr/index_fr.php)
+* [Piloter sa ferme](https://www.pilotersaferme.com/agriculteurs/)
+
 
 ### d. Critères d’acceptabilité du produit
 
@@ -80,60 +77,69 @@ fonctionne très bien.
 
 Les fonctions primaires / obligatoires sont :
 
-- Connexion à la db pour pouvoir extraire les informations nécessaires
-- Encoder des factures
-- Envoyer par mail, un fichier pdf avec la facture générée
-- Pouvoir imprimer la facture
-- Gérer le paiement des factures (si le client a payé ou pas – bouton « oui / non » )
+- Encoder les données de chaque animal
+- Gérer les données de chaque animal
 - L’application sera facilement modifiable car elle sera fournie avec une documentation
     qui expliquerait l’utilité et l’utilisation de chaque module
-- Possibilité d’ajouter et d’effacer des utilisateurs
-- Pouvoir générer un fichier csv avec les clients qui ont eu des factures de +250 Euros
-    entre certaines dates.
+- Possibilité d’ajouter et d’effacer des animaux
+- Pouvoir générer un fichier csv avec tous les animaux ou bien avec une catégorie en particulier.
 
 ### b. Besoins non fonctionnels
 
-- La DBJ ne sera jamais impactée/modifiée par le logiciel
-- Les données vont être stockées dans une base de données afin que l’application pusse
-    les traiter
-- L’application utilisera Python 3 et SQLite et Docker
+- Les données vont être stockées dans un fichier sur la machine du client
+- L’application utilisera le build "1.8.0_261" de JAVA
 - L’application va toujours prendre en compte les nouvelles données
-- L’application adaptera ses calculs en fonction des nouvelles données
 - Chaque module sera testé avant d’être mis dans l’ensemble du programme
 
 ## 3. Contraintes
 
 ### a. Couts
 
-Suite à notre analyse, les couts engendrés vont être de maximum 20euros par un pour un
-VPS.
+En tenant compte que ceci est un projet scolaire qui a comme but d'aider une partie de la communauté 
+la solution restera gratuite.
 
 ### b. Délais
 
-Le délai final pour la réalisation de l’application sera le mois de juin 2020, lors de la fin du
+Le délai final pour la réalisation de l’application sera le 20 Aout 2020., lors de la fin du
 projet.
-
-### c. Autres contraintes
-
-En tenant compte que l’entreprise TM Net respecte les règles RGPD, l’application doit être
-parfaitement sécurisée dans le transfert des données avec la base de données principale mais
-aussi avec la base de données propre. De plus, toute information qui se trouve dans les DB
-doit rester confidentielle.
-
 
 ## 4. Déroulement du projet
 
 ### a. Planification
 
-Toutes les communications seront faites via la plateforme Teams qui centralisera toutes nos
-ressources et toutes nos plateformes.
-Trello sera utilisé afin d’avoir une meilleure vision de notre avancement du travail de
-chacun. Chaque tache sera conçue afin qu’un des membres puisse la réaliser seul.
-Notre rendement sera aussi calculé en fonction de notre nombre d’heures travaillée et du
-résultat obtenu. Pour comptabiliser nos heures nous utilisons Clockify.
-Afin de partager nos codes et d’avoir un versioning de notre travail, nous utiliseront GitHub.
+Toutes les communications avec le client seront faites via la plateforme **Facebook**
+qui centralisera toutes nos idées.
+
+**Trello** sera utilisé afin d’avoir une meilleure vision de mon avancement du travail.
+Chaque tache sera conçue afin qu'elle puisse être traitée pendant une session de travail
+de 3-4h.
+
+Mon rendement sera aussi calculé en fonction de notre nombre d’heures travaillées et du
+résultat obtenu. Pour comptabiliser mes heures j'utilise **Clockify**.
+
+Afin de partager mon code et d’avoir un versioning de mon travail, j'utilise **GitHub**.
 
 ### b. Plan d’assurance qualité
 
 Pour assurer la qualité et le bon fonctionnement, chaque fonctionnalité sera vérifiée par des
 tests unitaires.
+
+Le client va tester l'application après chaque nouveauté. En tenant compte de son manque de 
+connaissances informatique, cela va donner une bonne idée sur la faciliter d'utilisation de 
+FermeLand.
+
+
+## 5. BackLog
+
+_1 US_ En tant qu'administrateur je veux avoir une application qui est capable d'être diminuée et augmentée, en fonction de la taille de l'écran afin qu'elle puisse être utilisée sur plusieurs machines, neuves ou plus anciennes.
+
+
+_2. US_ En tant qu'administrateur je veux avoir un fond vert, avec une image de petite ferme afin d'avoir un rendu joli pour mon application.
+
+L'image en question se trouve dans le dossier 'imgs' sous le nom de 'fond-ferme'.
+
+
+_3 US_ En tant qu'administrateur je veux avoir une application qui est capable d'afficher les icônes des animaux afin de choisir l’espèce à gérer.
+
+Les icônes seront afficher 4 par ligne, à une distance de 50px l'une de l'autre. Les images à utiliser se retrouvent dans le dossier 'imgs'.
+ 
