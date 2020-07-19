@@ -62,17 +62,21 @@ Exemple d'entreprise qui offrent des solutions de gestion :
 
 ### d. Critères d’acceptabilité du produit
 
-La première condition pour que le projet soit accepté pour la mise en production, la plateforme
-doit être plus facile à utiliser que l’ancien système.
+La première condition pour que le projet soit accepté pour la mise en production est
+que la solution fonctionne et qu'elle soit gratuite.
 
+La deuxième condition : client veut s'impliquer dans le processus de création visuel afin d'apprendre, chose 
+qui va me permettre de travailler automatiquement d'une manière 'Agile'. Une fois par semaine
+nous allons nous voir afin de discuter de l'avancée et de choisir ensemble les différentes 
+fenêtres.
 
-La deuxième condition est la création des nouvelles fonctionnalités utiles.
-Le client préfère une application web plus basique du point de vue du design, mais qui
-fonctionne très bien.
 
 ## 2. Expression des besoins
 
 ### a. Besoins fonctionnels
+
+La liste complète des US peut-être trouvée à la fin de ce document, ainsi que sur [Trello](https://trello.com/b/GVPvaXqx/scrum-alone-fermeland): 
+
 
 Les fonctions primaires / obligatoires sont :
 
