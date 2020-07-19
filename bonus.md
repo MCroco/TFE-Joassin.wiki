@@ -1,0 +1,1 @@
+Dans ce projet j'ai pu ré-utiliser la méthodologie Scrum-Agile avec mon vrai client, Hugo Dessy.
