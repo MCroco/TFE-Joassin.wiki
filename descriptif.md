@@ -11,4 +11,4 @@ Via une interface graphique, l'utilisateur pourra :
 * Effacer l'enregistrement d'un animal
 * Filtrer les animaux en fonction de leur poids, ID, age, et d'autres paramètres
 
-La version de Java utilisée pour réaliser ce projet est le build 1.8.0_261-b12 .
+La version de Java utilisée pour réaliser ce projet est le build 1.8.0_261-b12 et je JDK 14.02
