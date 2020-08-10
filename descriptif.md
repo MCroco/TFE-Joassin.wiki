@@ -7,8 +7,9 @@ Le but de ce projet en JAVA est de créer une solution aussi efficace que possib
 
 Via une interface graphique, l'utilisateur pourra : 
 * Enregistrer un nouvel animal, en choisissant une des catégories pré-existantes
-* Modifier les informations concernant un animal
-* Effacer l'enregistrement d'un animal
-* Filtrer les animaux en fonction de leur poids, ID, age, et d'autres paramètres
+* Voir les informations de chaque animal
+* Créer un enfant a l'animal
+* Voir l'enfant dans la liste
+* Ajouter des médications et des vaccins pour l'animal et son enfant
 
 La version de Java utilisée pour réaliser ce projet est le build 1.8.0_261-b12 et je JDK 14.02
