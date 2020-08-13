@@ -6,6 +6,7 @@
   * [A.5 Architecture MVC](https://github.com/MCroco/Bibli/wiki/MVC)
   * [A.6 Collection](https://github.com/MCroco/Bibli/wiki/collection)
   * [A.7 Interface graphique](https://github.com/MCroco/Bibli/wiki/int-graphique)
+  * [B.1 Encapsulation](https://github.com/MCroco/Bibli/wiki/encapsulation)
   * [B.1 Gestion des erreurs](https://github.com/MCroco/Bibli/wiki/gestion-error)
   * [B.2 Tests unitaires](https://github.com/MCroco/Bibli/wiki/tests)
   * [B.3 Git](https://github.com/MCroco/Bibli/wiki/git)
