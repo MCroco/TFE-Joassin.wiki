@@ -28,32 +28,31 @@
 
 ### a. Contexte
 
-Dans le cadre de mon cours, Développement informatique avancé orienté application, j'ai dû développer une application qui a une certaine utilité et qui réponds aux critères vus en cours. Suite à plusieurs idées trop simples, ou bien déjà utilisée sur internet, j'ai pense à faire l'application FermeLand.
+Dans le cadre du cours de Développement informatique avancé orienté application, j'ai été amené à développer une application ayant une certaine utilité et répondant aux critères vus en cours. Suite à plusieurs idées jugées trop simples, ou bien déjà disponibles sur internet, j'ai pensé au concept de l'application FermeLand.
 
 En tenant compte le cadre spécial du projet(examen de seconde session) et du temps limité, le seul client sera mon voisin, éleveur de 10 poules, un mouton, un chat et un chien.
 
-Le but de ce projet en JAVA est de créer une solution aussi efficace que possible, afin de simplifier la vie des fermiers et des personnes qui pourront avoir des petits élevages.
+Le but de ce projet en JAVA est de créer une solution aussi efficace que possible, afin de simplifier la vie des fermiers et des personnes possédant des petits élevages.
 
 
 ### b. Objectifs
 
 
-FermeLand est une aide pour les fermiers et pour les personnes qui veulent avoir leur petit élevage 
-à la maison. Nous savons tous que le travail de fermier est très compliqué et bien épuisant, c'est 
-pour cela que cette application à comme but de leur faciliter la vie lors des inspections vétérinaires
-periodiques.
+FermeLand est un outil, une aide et un appui pour les fermiers ainsi que pour les personnes ayant pour projet d'avoir leur petit élevage 
+à la maison. Nous savons tous que le travail de fermier est particulièrement compliqué et épuisant, c'est 
+pour cela que notre application a pour but de leur faciliter la vie lors des visites vétérinaires
+périodiques.
 
-Nous voulons aussi soutenir toute personne qui veut s'investir dans le milieu de l'élevage amateur 
-c'est pour cela que nous notre solution restera gratuite.
+Notre objectif est également de soutenir toute personne qui veut s'investir dans le milieu de l'élevage amateur. 
+Notre solution restera donc gratuite.
 
 
 ### c. Description de l’existant
 
-En ce moment il existe des solutions qui permettent la gestion de toute une ferme. 
-Malheureusement ces options impliquent beaucoup d'options qui peuvent s'avérer 
-inutiles, une difficulté en plus pour les personnes moins aptes à utiliser un PC, 
-mais aussi elles excluent les petits fermiers et les éleveurs amateurs, par leur 
-prix d'au moins 180€.
+En ce moment, il existe déjà des solutions qui permettent la gestion de toute une ferme. 
+Malheureusement, celles-ci proposent beaucoup de fonctionnalités pouvant s'avérer non pertinentes et par extension, représentant une difficulté en plus pour les personnes moins aptes à utiliser un PC. 
+Outre cela, elles excluent aussi les plus petits fermiers et les éleveurs amateurs de par leur 
+coût d'au moins 180€.
 
 Exemple d'entreprise qui offrent des solutions de gestion : 
 * [iFarma](https://ifarma.agrostis.gr/index_fr.php)
@@ -62,12 +61,12 @@ Exemple d'entreprise qui offrent des solutions de gestion :
 
 ### d. Critères d’acceptabilité du produit
 
-La première condition pour que le projet soit accepté pour la mise en production est
+La première condition pour que le projet soit validé et puisse voir le jour est
 que la solution fonctionne et qu'elle soit gratuite.
 
-La deuxième condition : client veut s'impliquer dans le processus de création visuel afin d'apprendre, chose 
-qui va me permettre de travailler automatiquement d'une manière 'Agile'. Une fois par semaine
-nous allons nous voir afin de discuter de l'avancée et de choisir ensemble les différentes 
+La deuxième condition : Le client présente une volonté de s'impliquer dans le processus de création visuelle afin d'apprendre, élément clé 
+qui va nous permettre de travailler automatiquement de manière 'Agile'. Une fois par semaine,
+nous prévoirons un entretien afin de discuter de l'avancée du projet et de choisir ensemble les différentes 
 fenêtres.
 
 
@@ -75,7 +74,7 @@ fenêtres.
 
 ### a. Besoins fonctionnels
 
-La liste complète des US peut-être trouvée à la fin de ce document, ainsi que sur [Trello](https://trello.com/b/GVPvaXqx/scrum-alone-fermeland): 
+La liste complète des US peut être trouvée à la fin de ce document, ainsi que sur [Trello](https://trello.com/b/GVPvaXqx/scrum-alone-fermeland): 
 
 
 Les fonctions primaires / obligatoires sont :
@@ -83,22 +82,22 @@ Les fonctions primaires / obligatoires sont :
 - Encoder les données de chaque animal
 - Gérer les données de chaque animal
 - L’application sera facilement modifiable car elle sera fournie avec une documentation
-    qui expliquerait l’utilité et l’utilisation de chaque module
+    qui explique l’utilité et l’utilisation de chaque module
 - Possibilité d’ajouter et d’effacer des animaux
 - Pouvoir générer un fichier csv avec tous les animaux ou bien avec une catégorie en particulier.
 
 ### b. Besoins non fonctionnels
 
-- Les données vont être stockées dans un fichier sur la machine du client
+- Les données seront stockées dans un fichier sur la machine du client
 - L’application utilisera le build "1.8.0_261" de JAVA
-- L’application va toujours prendre en compte les nouvelles données
-- Chaque module sera testé avant d’être mis dans l’ensemble du programme
+- L’application prendra toujours en compte les nouvelles données
+- Chaque module sera testé avant d’être implémenté dans l’ensemble du programme
 
 ## 3. Contraintes
 
-### a. Couts
+### a. Coûts
 
-En tenant compte que ceci est un projet scolaire qui a comme but d'aider une partie de la communauté 
+En tenant compte que ceci est un projet scolaire qui a pour objectif d'aider une partie de la communauté des éleveurs, 
 la solution restera gratuite.
 
 ### b. Délais
@@ -110,26 +109,25 @@ projet.
 
 ### a. Planification
 
-Toutes les communications avec le client seront faites via la plateforme **Facebook**
+Toutes communications avec le client seront effectuées via la plateforme **Facebook**
 qui centralisera toutes nos idées.
 
-**Trello** sera utilisé afin d’avoir une meilleure vision de mon avancement du travail.
-Chaque tache sera conçue afin qu'elle puisse être traitée pendant une session de travail
+**Trello** sera utilisé afin d’avoir une meilleure vision de l'avancement de notre travail.
+Chaque tâche sera conçue afin qu'elle puisse être traitée pendant une session de travail
 de 3-4h.
 
-Mon rendement sera aussi calculé en fonction de notre nombre d’heures travaillées et du
-résultat obtenu. Pour comptabiliser mes heures j'utilise **Clockify**.
+Le rendement sera également calculé en fonction de notre nombre d’heures travaillées et du
+résultat obtenu. Pour comptabiliser nos heures, nous utiliserons **Clockify**.
 
-Afin de partager mon code et d’avoir un versioning de mon travail, j'utilise **GitHub**.
+Afin de partager le code et d’avoir un versioning du travail, nous utiliserons **GitHub**.
 
 ### b. Plan d’assurance qualité
 
-Pour assurer la qualité et le bon fonctionnement, chaque fonctionnalité sera vérifiée par des
+Pour assurer la qualité du travail ainsi que son bon fonctionnement, chaque fonctionnalité sera vérifiée par des
 tests unitaires.
 
-Le client va tester l'application après chaque nouveauté. En tenant compte de son manque de 
-connaissances informatique, cela va donner une bonne idée sur la faciliter d'utilisation de 
-FermeLand.
+Le client aura l'occasion de tester l'application après chaque nouveauté. Cela démontrera par la pratique la facilité d'utilisation de 
+FermeLand en prenant en compte les éventuelles lacunes en informatique de celui-ci.
 
 
 ## 5. BackLog
