@@ -79,12 +79,11 @@ La liste complète des US peut être trouvée à la fin de ce document, ainsi qu
 
 Les fonctions primaires / obligatoires sont :
 
-- Encoder les données de chaque animal
-- Gérer les données de chaque animal
-- L’application sera facilement modifiable car elle sera fournie avec une documentation
-    qui explique l’utilité et l’utilisation de chaque module
-- Possibilité d’ajouter et d’effacer des animaux
-- Pouvoir générer un fichier csv avec tous les animaux ou bien avec une catégorie en particulier.
+* Encoder les données de chaque animal
+* Ajouter des progénitures à chaque animal
+* Voir les informations de chaque animal et de ses éventuelles progénitures
+* L’application sera facilement modifiable car elle sera fournie avec une documentation qui expliquerait l’utilité et l’utilisation de chaque module
+* Avoir des interfaces graphiques que l'utilisateur peut facilement utiliser
 
 ### b. Besoins non fonctionnels
 
