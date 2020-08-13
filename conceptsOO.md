@@ -12,7 +12,7 @@ Pour bien étoffer le sujet de sujet de OO, nous avons utilisé **6 interfaces e
 
 En tenant compte du fait que les les interfaces graphiques ont été faites à la main, nous avons également utilisé l'héritage dans ces classes- là.
 
-Dans les images ci-dessus, vous pourrez observer des exemples du code:
+Dans les images ci-dessous, vous pourrez observer des exemples du code:
 
 ![Classe Animal](https://github.com/MCroco/Bibli/blob/master/preuves/OO1.JPG)
 
