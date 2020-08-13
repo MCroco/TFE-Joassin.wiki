@@ -13,7 +13,7 @@ L'application fonctionne convenablement et l'utilisateur est satisfait.
 ## Conclusion par rapport aux attentes
 
 ### Tests unitaires
-Avec du recul, il aurait été plus judicieux de faire des test unitaires, du moins pour certaines fonctionnalités. Cela aurait même pu nous épargner pas mal de temps consacré à remédier aux bugs.
+Avec du recul, il aurait été plus judicieux de faire des tests unitaires, du moins pour certaines fonctionnalités. Cela aurait même pu nous épargner pas mal de temps consacré à remédier aux bugs.
 
 
 ### Documentation
