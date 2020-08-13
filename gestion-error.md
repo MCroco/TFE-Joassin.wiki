@@ -1,6 +1,6 @@
-La gestion d'erreurs a été utilisée plusieurs reprises.
+La gestion d'erreurs a été utilisée à plusieurs reprises.
 
-Dans cette exemple:
-L'application a besoin au lancement d'un fichier data.ser. Lors du premier lancement 
+Dans cet exemple:
+L'application a besoin d'un fichier data.ser. Lors du premier lancement 
 
 ![](https://github.com/MCroco/Bibli/blob/master/preuves/Try-catch.JPG)
