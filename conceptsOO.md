@@ -1,6 +1,6 @@
 Pourquoi OO ? 
 Le choix du projet était réfléchi à l'avance afin d'intégrer facilement l'orienté objet.
-L'intérêt était de simplement ne pas devoir à chaque fois recréer des classes qui ont les mêmes propriétés.
+L'intérêt était de simplement ne pas devoir à chaque fois recréer des classes possédant les mêmes propriétés.
 
 **L'idée principale :**
 
