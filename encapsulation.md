@@ -6,3 +6,5 @@ Ex :
 ![Vars](https://github.com/MCroco/Bibli/blob/master/preuves/Encapsulation3.JPG)
 
 ![Set and get](https://github.com/MCroco/Bibli/blob/master/preuves/Encapsulation4.JPG)
+
+Dans ce cas j'ai utilisé que des getters car il n'y a pas besoin de setters.
