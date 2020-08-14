@@ -4,7 +4,7 @@ Les points forts de la réalisation sont mis en avant, et des pistes d’amélio
 
 * L'application a toutes les fonctionnalités dont le client à besoin
 * La liste des animaux et des sous-espèces est bien complète 
-* Beaucoup de systèmes de vérifications son mis en place afin que l'utilisateur soit obligé de choisir une valeur
+* Beaucoup de systèmes de vérifications son mis en place afin que l'utilisateur soit obligé de bien compléter les formulaires
 * JavaDoc complète 
 * Une encapsulation bien réfléchie
 
