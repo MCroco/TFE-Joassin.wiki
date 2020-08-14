@@ -7,4 +7,7 @@ Ex :
 
 ![Set and get](https://github.com/MCroco/Bibli/blob/master/preuves/Encapsulation4.JPG)
 
-Dans ce cas j'ai utilisé que des getters car il n'y a pas besoin de setters.
+
+**Pourquoi ?**
+
+Dans ce cas j'ai utilisé que des getters car il n'y a pas besoin de setters, cat je n'ai pas besoin de modifier ces valeurs, mais bien juste les accéder.
