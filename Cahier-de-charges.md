@@ -115,10 +115,7 @@ qui centralisera toutes nos idées.
 Chaque tâche sera conçue afin qu'elle puisse être traitée pendant une session de travail
 de 3-4h.
 
-Le rendement sera également calculé en fonction de notre nombre d’heures travaillées et du
-résultat obtenu. Pour comptabiliser nos heures, nous utiliserons **Clockify**.
-
-Afin de partager le code et d’avoir un versioning du travail, nous utiliserons **GitHub**.
+Afin de partager le code et d’avoir un versionnage du travail, nous utiliserons **GitHub**.
 
 ### b. Plan d’assurance qualité
 
@@ -131,15 +128,25 @@ FermeLand en prenant en compte les éventuelles lacunes en informatique de celui
 
 ## 5. BackLog
 
-_1 US_ En tant qu'administrateur je veux avoir une application qui est capable d'être diminuée et augmentée, en fonction de la taille de l'écran afin qu'elle puisse être utilisée sur plusieurs machines, neuves ou plus anciennes.
+_1 US_ En tant qu'administrateur je veux avoir une application qui est capable de s'executer sous n'importe quelle plateforme, afin que je puisse l'utiliser sur toutes mes machines.
+
+L'application doit être faite en Java afin d'avoir le cross-platforme. 
 
 
-_2. US_ En tant qu'administrateur je veux avoir un fond vert, avec une image de petite ferme afin d'avoir un rendu joli pour mon application.
 
-L'image en question se trouve dans le dossier 'imgs' sous le nom de 'fond-ferme'.
+_2. US_ En tant qu'utilisateur je veux avoir dés que l'application s'ouvre, écrit "Bienvenue M. Dessy!"
+
+L'écriture se fera avec une police de 14, en haut d'une fenêtre de 500x300px, sur un fonds gris claire, A gauche de cette inscription il y aura l'image d'un petit fermier avec une fourche à la main. L'image aura 125x125px.
 
 
-_3 US_ En tant qu'administrateur je veux avoir une application qui est capable d'afficher les icônes des animaux afin de choisir l’espèce à gérer.
+_3 US_ En tant qu'utilisateur je veux avoir sur le dachboard 2 bouton, un pour ajouter un animal et l'autre pour voir mes animaux.
 
-Les icônes seront afficher 4 par ligne, à une distance de 50px l'une de l'autre. Les images à utiliser se retrouvent dans le dossier 'imgs'.
- 
+Les deux boutons seront l'un audessus de l'autre, à une distance de 50px et ils auront chaqu'un une image representative de ce qu'ils font.
+
+Sur le bouton d'ajout : 
+IMG : un plus
+Texte : Ajouter animal
+
+Sur le bouton de visionnage : 
+IMG : un oeil
+Texte : Voir animaux
