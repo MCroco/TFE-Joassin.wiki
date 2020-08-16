@@ -150,3 +150,5 @@ Texte : Ajouter animal
 Sur le bouton de visionnage : 
 IMG : un oeil
 Texte : Voir animaux
+
+_4 US_ En tant qu'utilisateur je veux pouvoir créer un
