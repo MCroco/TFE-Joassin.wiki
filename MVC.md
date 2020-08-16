@@ -1,0 +1,3 @@
+En ce qu'il concerne l'architecture de structure MVC elle a été respectée. Malgré tout elle a été faite avec des Action Listener, du au nombre relativement petit d'interactions au sein de l'application. La structure peut-être parfaitement expliquée et appliquée. Cela peut-être aussi vue grâce au diagramme UML. 
+
+Les 3 parties sont bien distinctes et la communication entre elles se fait bien à travers je contrôleur.
