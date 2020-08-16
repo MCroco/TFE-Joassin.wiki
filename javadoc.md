@@ -1,1 +1,1 @@
-La JavaDoc est bien compléte et elle est disponible à l'adresse suivante : 
+La JavaDoc est bien complète et elle est disponible à l'adresse suivante : 
