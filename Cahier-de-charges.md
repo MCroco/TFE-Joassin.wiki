@@ -129,7 +129,7 @@ FermeLand en prenant en compte les éventuelles lacunes en informatique de celui
 ## 5. BackLog
 
 
-_1 US_ En tant qu'administrateur je veux avoir une application qui est capable de s'executer sous n'importe quelle plateforme, afin que je puisse l'utiliser sur toutes mes machines.
+# _1 US_ En tant qu'administrateur je veux avoir une application qui est capable de s'executer sous n'importe quelle plateforme, afin que je puisse l'utiliser sur toutes mes machines.
 
 L'application doit être faite en Java afin d'avoir le cross-platforme. 
 
@@ -178,7 +178,7 @@ vaccine = {"Tenivac", "MMRV", "Typhoid-Oral", "Flulaval", "MenACWY", "MenB", "Fl
 animalTypes = {"Mamifere", "Reptile", "Aviaire", "Aquatique", "Insecte"};
 
 
-Calendrier
+Calendrier :
 
 dates = {};
 
