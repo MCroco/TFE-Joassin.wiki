@@ -50,7 +50,7 @@ vaccine = {"Tenivac", "MMRV", "Typhoid-Oral", "Flulaval", "MenACWY", "MenB", "Fl
 animalTypes = {"Mamifere", "Reptile", "Aviaire", "Aquatique", "Insecte"};
 
 
-Calendrier
+Calendrier : 
 
 dates = {};
 
@@ -107,7 +107,7 @@ Infos à ne pas ajouter dans le formulaire :
 * espèce
 * sous-espèce
 
-Infos à ajouter
+Infos à ajouter :
 * nom
 * jour de naissance
 * vaccin
