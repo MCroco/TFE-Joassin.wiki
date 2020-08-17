@@ -6,7 +6,8 @@ Tous les packages ont leur propre package-info afin qu'un autre développeur pui
 
 ## Classes
 
-
+![](https://github.com/MCroco/Bibli/blob/master/preuves/javadoc3.JPG)
+![](https://github.com/MCroco/Bibli/blob/master/preuves/javadoc4.JPG)
 ![](https://github.com/MCroco/Bibli/blob/master/preuves/javadoc5.JPG)
 
 ## Méthodes
