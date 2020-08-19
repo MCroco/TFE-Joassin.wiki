@@ -1,4 +1,6 @@
-# BackLog
+# Sujet validé
+
+## BackLog
 
 
 ### _1 US_ En tant qu'administrateur je veux avoir une application qui est capable de s'executer sous n'importe quelle plateforme, afin que je puisse l'utiliser sur toutes mes machines.
